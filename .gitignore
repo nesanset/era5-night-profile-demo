@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 node_modules/
 frontend/dist/
+*.tsbuildinfo
 backend/data/*.sqlite3
 !backend/data/demo.sqlite3
 !backend/data/.gitkeep
