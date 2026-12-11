@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+frontend/dist/
+backend/data/*.sqlite3
+!backend/data/demo.sqlite3
+!backend/data/.gitkeep
+.DS_Store
